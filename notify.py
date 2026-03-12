@@ -1,6 +1,8 @@
 """Учебная программа: формирует уведомление дежурному по станции.
-Настройки читаются из config.ini. Сетевых вызовов нет: сообщение выводится на экран."""
+Настройки читаются из config.ini, ключ шлюза - из переменной окружения.
+Сетевых вызовов нет: сообщение выводится на экран."""
 import configparser
+import os
 
 
 def load_config(path="config.ini"):
@@ -16,4 +18,5 @@ def build_message(station, train):
 if __name__ == "__main__":
     cfg = load_config()
     print("Шлюз:", cfg["gateway"]["url"])
+    print("Ключ задан:", bool(os.environ.get("STARIS_API_KEY")))
     print(build_message("Гомель-Пассажирский", "№ 645Б"))
