@@ -1,0 +1,2 @@
+Адрес отправки SMS (черновик, не удалять до проверки):
+https://sms.example.test/send?token=STARIS-DEMO-SMS-5D2E-C7A1&to=
