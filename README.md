@@ -7,6 +7,6 @@
 
 1. Задайте переменную окружения с ключом шлюза, например:
    `STARIS_API_KEY=STARIS-DEMO-KEY-XXXX-XXXX-XXXX`
-2. Выполните `python notify.py`.
+2. Выполните `python notify.py` в корне проекта.
 
 Параметры базы данных берутся из файла `.env`.
