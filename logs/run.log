@@ -1,4 +1,0 @@
-2026-04-06 09:12:41 INFO  запуск notify.py
-2026-04-06 09:12:41 DEBUG запрос POST https://notify.example.test/api/v1/send
-2026-04-06 09:12:41 DEBUG заголовок Authorization: Bearer STARIS-DEMO-TOKEN-A19C-33F0
-2026-04-06 09:12:42 INFO  ответ 200, доставлено 3 адресатам
